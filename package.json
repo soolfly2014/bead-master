@@ -1,8 +1,9 @@
 {
-  "name": "拼豆达人-(bead-master)",
+  "name": "bead-master",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://soolfly2014.github.io/bead-master",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
